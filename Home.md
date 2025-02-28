@@ -1,0 +1,3 @@
+# Introducción
+
+Este espacio tiene como objetivo centralizar la documentación de los proyectos desarrollados por el equipo de Maikron. A través de esta documentación, se busca definir y unificar los lineamientos mínimos necesarios que deben seguirse para garantizar la escritura de software de calidad. Esto incluye la adopción de buenas prácticas en el desarrollo, la implementación de procesos eficientes de pruebas, la elaboración de documentación clara y estructurada, así como el mantenimiento adecuado de las aplicaciones a lo largo del tiempo. De esta manera, se promueve la coherencia, la calidad y la sostenibilidad de los proyectos dentro del equipo.
